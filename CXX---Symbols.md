@@ -2361,3 +2361,42 @@ view_state_callback(CGLSContextRec*, void*, unsigned int)
 view_state_new(_CGLContextObject*, _CGLContextObject*, _CGLPixelFormatObject*, unsigned int, unsigned int)
 write_attr(unsigned int, void const*, _CAValueType, void*)
 ```
+---
+```
+CA::Mat2Impl::
+	mat2_apply_to_rect_interior(double const*, CA::Rect&)
+	mat2_apply_to_rect(double const*, double*)
+	mat2_invert(double*, double const*)
+	mat2_mix(double*, double const*)
+	mat2_mix(double*, double const*, double const*, double)
+	mat2_get_unmatrix(double const*, CA::UnMat2&)
+	mat2_set_unmatrix(double*, CA::UnMat2 const&)
+	mat2_concat(double*, double const*, double const*)
+	mat2_pow(double*, int)
+	mat2_identity_double
+CA::Mat4Impl::
+	mat4_invert(double*, double const*)
+	mat4_is_affine(double const*)
+	mat4_unapply_inverse_to_rect(double const*, double*)
+	mat4_unapply_inverse_to_point2(double const*, double*)
+	mat4_apply_to_rect(double const*, double*)
+	mat4_apply_to_point2(double const*, double const*)
+	mat4_is_2d_affine(double const*)
+	mat4_is_rectilinear(double const*)
+	mat4_apply_to_point4(double const*, double*, long, double const*, long, ...)
+	mat4_set_rotation(double*, double, double, double, double)
+	mat4_mix(double*, double const*, double const*, double)
+	mat4_get_unmatrix(double const*, CA::UnMat4&, bool)
+	mat4_set_unmatrix(double*, CA::UnMat4 const&)
+	mat4_pow(double*, int)
+	mat4_concat(float*, double const*, float const*)
+	mat4_concat(double*, CGAffineTransform const&, double const*)
+	mat4_is_affine_with_z_translate(double const*)
+	mat4_is_front_facing(double const*)
+	mat4_transpose(double*, double const*)
+	mat4_get_scale(double const*, double*, double*)
+	mat4_apply_to_point4(double const*, float*, long, float const*, long, ...)
+	mat4_identity_float
+	mat4_identity_double
+	mat4_null_double
+```
